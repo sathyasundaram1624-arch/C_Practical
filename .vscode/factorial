@@ -1,0 +1,16 @@
+#include <stdio.h>
+long factorial (int n ){
+    if (n==d|n==1)
+    return 1;
+else
+return *factorial(n-1);
+}
+int main (){
+    int num;
+    printf ("Enter a Number:");
+    scanf ("%d"& num);
+
+    printf("Factorial of %d is %\d \n",num,factorial (num));
+
+    return 0;
+}
